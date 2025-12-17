@@ -1,0 +1,7 @@
+gle-energy-frontend/
+│
+├── frontend/
+│   ├── index.html
+│   ├── main.jsx
+│   └── package.json
+├── README.md
